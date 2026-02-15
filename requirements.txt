@@ -1,0 +1,4 @@
+markdown>=3.5.0
+networkx>=3.2.0
+pyvis>=0.3.2
+pytest>=8.0.0
